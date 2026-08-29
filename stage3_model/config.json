@@ -1,0 +1,30 @@
+{
+  "history_db_root": "历史数据库",
+  "training_db_path": "data/training.db",
+  "model_dir": "stage3_model/models",
+  "registry_db_path": "data/model_registry.db",
+  "output_root": "output",
+  "refit_interval_days": 90,
+  "elo": {
+    "initial_rating": 1500,
+    "k_factor": 20,
+    "home_advantage": 65,
+    "draw_base": null
+  },
+  "poisson": {
+    "window_size": 10,
+    "lambda_floor": 0.2,
+    "max_goals": 6,
+    "shrink_k": 3.0
+  },
+  "backtest": {
+    "seasons": 4,
+    "exclude_latest_seasons": 1,
+    "weight_grid_step": 0.1,
+    "competitions": ["36", "31", "8", "34", "11", "4", "21", "22", "26", "15", "25", "13"],
+    "include_all": false
+  },
+  "validate": {
+    "holdout_seasons": 1
+  }
+}

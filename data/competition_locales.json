@@ -1,0 +1,184 @@
+{
+  "_comment": "Competition Locale profiles（2026-08-16）。aliases 匹配：精确优先，≥3 字符才子串（避免 西甲/墨西甲、J1/J2 误匹配）。intercontinental 赛事语言 = primary + 参赛球队当地语言。country 为 ISO alpha-2。",
+  "uefa_champions_league": {
+    "aliases": ["欧冠", "欧洲冠军联赛", "UEFA Champions League", "Champions League", "欧冠联赛"],
+    "region": "Europe",
+    "languages": ["en"],
+    "market": "en-GB",
+    "intercontinental": true
+  },
+  "uefa_europa_league": {
+    "aliases": ["欧联", "欧罗巴", "欧联杯", "UEFA Europa League", "Europa League"],
+    "region": "Europe",
+    "languages": ["en"],
+    "market": "en-GB",
+    "intercontinental": true
+  },
+  "uefa_conference_league": {
+    "aliases": ["欧协", "欧会杯", "UEFA Conference League", "Conference League"],
+    "region": "Europe",
+    "languages": ["en"],
+    "market": "en-GB",
+    "intercontinental": true
+  },
+  "conmebol_libertadores": {
+    "aliases": ["解放者杯", "南美解放者杯", "Copa Libertadores", "Libertadores"],
+    "region": "South America",
+    "languages": ["es", "pt"],
+    "market": "es-419",
+    "intercontinental": true
+  },
+  "conmebol_sudamericana": {
+    "aliases": ["南美杯", "南美俱乐部杯", "Copa Sudamericana", "Sudamericana"],
+    "region": "South America",
+    "languages": ["es", "pt"],
+    "market": "es-419",
+    "intercontinental": true
+  },
+  "eng_premier_league": {
+    "aliases": ["英超", "英格兰超级联赛", "Premier League", "EPL"],
+    "country": "GB", "languages": ["en"], "market": "en-GB"
+  },
+  "eng_championship": {
+    "aliases": ["英冠", "英格兰冠军联赛", "EFL Championship", "Championship"],
+    "country": "GB", "languages": ["en"], "market": "en-GB"
+  },
+  "eng_league_one": {
+    "aliases": ["英甲", "英格兰甲级联赛", "EFL League One", "League One"],
+    "country": "GB", "languages": ["en"], "market": "en-GB"
+  },
+  "eng_league_two": {
+    "aliases": ["英乙", "英格兰乙级联赛", "EFL League Two", "League Two"],
+    "country": "GB", "languages": ["en"], "market": "en-GB"
+  },
+  "eng_national_league_north": {
+    "aliases": ["英议北", "英格兰议会北部", "National League North"],
+    "country": "GB", "languages": ["en"], "market": "en-GB"
+  },
+  "eng_national_league_south": {
+    "aliases": ["英议南", "英格兰议会南部", "National League South"],
+    "country": "GB", "languages": ["en"], "market": "en-GB"
+  },
+  "esp_la_liga": {
+    "aliases": ["西甲", "西班牙甲级联赛", "La Liga", "Primera Division"],
+    "country": "ES", "languages": ["es"], "market": "es-ES"
+  },
+  "esp_segunda": {
+    "aliases": ["西乙", "西班牙乙级联赛", "La Liga 2", "Segunda Division"],
+    "country": "ES", "languages": ["es"], "market": "es-ES"
+  },
+  "ita_serie_a": {
+    "aliases": ["意甲", "意大利甲级联赛", "Serie A"],
+    "country": "IT", "languages": ["it"], "market": "it-IT"
+  },
+  "ger_bundesliga": {
+    "aliases": ["德甲", "德国甲级联赛", "Bundesliga"],
+    "country": "DE", "languages": ["de"], "market": "de-DE"
+  },
+  "fra_ligue_1": {
+    "aliases": ["法甲", "法国甲级联赛", "Ligue 1"],
+    "country": "FR", "languages": ["fr"], "market": "fr-FR"
+  },
+  "ned_eredivisie": {
+    "aliases": ["荷甲", "荷兰甲级联赛", "Eredivisie"],
+    "country": "NL", "languages": ["nl"], "market": "nl-NL"
+  },
+  "bel_pro_league": {
+    "aliases": ["比甲", "比利时甲级联赛", "Pro League", "Jupiler Pro League"],
+    "country": "BE", "languages": ["fr", "nl"], "market": "fr-BE"
+  },
+  "por_liga": {
+    "aliases": ["葡超", "葡萄牙超级联赛", "Primeira Liga"],
+    "country": "PT", "languages": ["pt"], "market": "pt-PT"
+  },
+  "tur_super_lig": {
+    "aliases": ["土超", "土耳其超级联赛", "Super Lig"],
+    "country": "TR", "languages": ["tr"], "market": "tr-TR"
+  },
+  "sco_premiership": {
+    "aliases": ["苏超", "苏格兰超级联赛", "Scottish Premiership"],
+    "country": "GB", "languages": ["en"], "market": "en-GB"
+  },
+  "jpn_j1_league": {
+    "aliases": ["日职", "日职联", "J1", "J1联赛", "Jリーグ", "J.League"],
+    "country": "JP", "languages": ["ja", "en"], "market": "ja-JP"
+  },
+  "jpn_j2_league": {
+    "aliases": ["日职乙", "J2", "J2联赛", "J2リーグ"],
+    "country": "JP", "languages": ["ja", "en"], "market": "ja-JP"
+  },
+  "kor_k_league_1": {
+    "aliases": ["韩K", "韩K联", "K1", "K League 1", "K联赛1", "K리그1"],
+    "country": "KR", "languages": ["ko", "en"], "market": "ko-KR"
+  },
+  "kor_k_league_2": {
+    "aliases": ["K2", "K League 2", "K联赛2", "K리그2"],
+    "country": "KR", "languages": ["ko", "en"], "market": "ko-KR"
+  },
+  "aus_a_league": {
+    "aliases": ["澳超", "澳大利亚超级联赛", "A-League"],
+    "country": "AU", "languages": ["en"], "market": "en-AU"
+  },
+  "bra_serie_a": {
+    "aliases": ["巴甲", "巴西甲", "巴西甲级联赛", "Brasileirao", "Serie A Brazil"],
+    "country": "BR", "languages": ["pt"], "market": "pt-BR"
+  },
+  "arg_primera": {
+    "aliases": ["阿甲", "阿根廷甲级联赛", "Liga Profesional", "Primera Division Argentina"],
+    "country": "AR", "languages": ["es"], "market": "es-AR"
+  },
+  "usa_mls": {
+    "aliases": ["美职业", "美国职业大联盟", "MLS", "Major League Soccer"],
+    "country": "US", "languages": ["en"], "market": "en-US"
+  },
+  "ksa_pro_league": {
+    "aliases": ["沙特联", "沙特职业联赛", "Saudi Pro League", "Roshn Saudi League"],
+    "country": "SA", "languages": ["ar", "en"], "market": "ar-SA"
+  },
+  "rus_premier_league": {
+    "aliases": ["俄超", "俄罗斯超级联赛", "Russian Premier League"],
+    "country": "RU", "languages": ["ru"], "market": "ru-RU"
+  },
+  "den_2_regionalliga": {
+    "aliases": ["德地区", "德国地区联赛", "Regionalliga"],
+    "country": "DE", "languages": ["de"], "market": "de-DE"
+  },
+  "esp_segunda_b": {
+    "aliases": ["西协甲", "西协乙", "西班牙足协联赛"],
+    "country": "ES", "languages": ["es"], "market": "es-ES"
+  },
+  "tur_tff_2": {
+    "aliases": ["土丙", "土耳其丙级联赛", "TFF 2. Lig"],
+    "country": "TR", "languages": ["tr"], "market": "tr-TR"
+  },
+  "swe_division_2": {
+    "aliases": ["瑞典丙", "瑞典第三级", "Division 2"],
+    "country": "SE", "languages": ["sv"], "market": "sv-SE"
+  },
+  "fra_championnat_national": {
+    "aliases": ["法丁", "法国丁级联赛", "National 3"],
+    "country": "FR", "languages": ["fr"], "market": "fr-FR"
+  },
+  "ita_serie_c": {
+    "aliases": ["意丙", "意大利丙级联赛", "Serie C"],
+    "country": "IT", "languages": ["it"], "market": "it-IT"
+  },
+  "arg_nacional": {
+    "aliases": ["阿乙", "阿根廷乙级联赛", "Primera Nacional"],
+    "country": "AR", "languages": ["es"], "market": "es-AR"
+  },
+
+  "_country_languages": {
+    "JP": ["ja"], "KR": ["ko"], "CN": ["zh"], "BR": ["pt"], "PT": ["pt"],
+    "AR": ["es"], "ES": ["es"], "MX": ["es"], "CO": ["es"], "CL": ["es"],
+    "PE": ["es"], "EC": ["es"], "UY": ["es"], "PY": ["es"], "BO": ["es"],
+    "VE": ["es"], "TR": ["tr"], "SA": ["ar"], "AE": ["ar"], "QA": ["ar"],
+    "GB": ["en"], "US": ["en"], "AU": ["en"], "IE": ["en"], "NZ": ["en"],
+    "DE": ["de"], "AT": ["de"], "CH": ["de", "fr", "it"],
+    "FR": ["fr"], "BE": ["fr", "nl"], "NL": ["nl"],
+    "IT": ["it"], "SE": ["sv"], "NO": ["no"], "DK": ["da"], "FI": ["fi"],
+    "GR": ["el"], "RU": ["ru"], "PL": ["pl"], "CZ": ["cs"], "HU": ["hu"],
+    "RO": ["ro"], "BG": ["bg"], "RS": ["sr"], "SK": ["sk"], "HR": ["hr"],
+    "AL": ["sq"], "UA": ["uk"], "EG": ["ar"], "MA": ["ar", "fr"]
+  }
+}

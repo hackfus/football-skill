@@ -1,0 +1,135 @@
+{
+  "_comment": "Multi-language Research Query terms（2026-08-16）。语言键用 ISO 639-1（与 locale profile 的 languages 一致）；术语为人工可维护配置，禁止 LLM 每次临时翻译。intent_priority 为默认优先级（伤停>停赛>首发>发布会>轮换>赛程>战意），杯赛会调整。",
+  "budgets": {
+    "LIGHT": 4,
+    "STANDARD": 8,
+    "DEEP": 15
+  },
+  "intent_priority": [
+    "injury", "absence", "suspension", "lineup",
+    "press_conference", "rotation", "schedule_congestion", "motivation"
+  ],
+  "cup_extra_intents": ["second_leg", "aggregate_score"],
+  "terms": {
+    "en": {
+      "injury": ["injury", "injuries"],
+      "absence": ["absence", "absent"],
+      "suspension": ["suspension", "suspended"],
+      "lineup": ["predicted lineup", "lineup news"],
+      "press_conference": ["press conference", "presser"],
+      "rotation": ["rotation", "squad rotation"],
+      "schedule_congestion": ["fixture congestion", "schedule congestion"],
+      "motivation": ["motivation", "season objective"],
+      "second_leg": ["second leg", "return leg"],
+      "aggregate_score": ["aggregate score", "aggregate"]
+    },
+    "ja": {
+      "injury": ["怪我", "負傷"],
+      "absence": ["欠場"],
+      "suspension": ["出場停止"],
+      "lineup": ["予想スタメン", "先発予想"],
+      "press_conference": ["記者会見"],
+      "rotation": ["ローテーション", "ターンオーバー"],
+      "schedule_congestion": ["過密日程"],
+      "motivation": ["モチベーション", "優勝争い"],
+      "second_leg": ["セカンドレグ", "第2戦"],
+      "aggregate_score": ["合計スコア", "2戦合計"]
+    },
+    "ko": {
+      "injury": ["부상"],
+      "absence": ["결장"],
+      "suspension": ["출장 정지"],
+      "lineup": ["예상 선발", "선발 라인업"],
+      "press_conference": ["기자회견"],
+      "rotation": ["로테이션"],
+      "schedule_congestion": ["빡빡한 일정"],
+      "motivation": ["동기부여", "우승 경쟁"],
+      "second_leg": ["2차전"],
+      "aggregate_score": ["합계 점수"]
+    },
+    "es": {
+      "injury": ["lesión", "lesionado"],
+      "absence": ["baja", "ausencia"],
+      "suspension": ["suspensión", "sanción"],
+      "lineup": ["once probable", "alineación"],
+      "press_conference": ["rueda de prensa", "conferencia"],
+      "rotation": ["rotación", "cambios en el once"],
+      "schedule_congestion": ["calendario cargado", "acumulación de partidos"],
+      "motivation": ["motivación", "objetivo de temporada"],
+      "second_leg": ["vuelta", "partido de vuelta"],
+      "aggregate_score": ["marcador global", "resultado agregado"]
+    },
+    "pt": {
+      "injury": ["lesão", "lesionado"],
+      "absence": ["desfalque", "ausência"],
+      "suspension": ["suspensão"],
+      "lineup": ["escalação provável", "time provável"],
+      "press_conference": ["coletiva de imprensa", "entrevista coletiva"],
+      "rotation": ["rotação", "poupar jogadores"],
+      "schedule_congestion": ["calendário apertado", "maratona de jogos"],
+      "motivation": ["motivação", "objetivo da temporada"],
+      "second_leg": ["jogo de volta", "partida de volta"],
+      "aggregate_score": ["placar agregado"]
+    },
+    "it": {
+      "injury": ["infortunio", "infortunato"],
+      "absence": ["assenza", "out"],
+      "suspension": ["squalifica"],
+      "lineup": ["probabile formazione"],
+      "press_conference": ["conferenza stampa"],
+      "rotation": ["turnover", "rotazione"],
+      "schedule_congestion": ["calendario fitto"],
+      "motivation": ["motivazione", "obiettivo stagionale"],
+      "second_leg": ["ritorno", "gara di ritorno"],
+      "aggregate_score": ["somma delle due gare"]
+    },
+    "de": {
+      "injury": ["Verletzung", "verletzt"],
+      "absence": ["Ausfall", "fehlt"],
+      "suspension": ["Sperre", "gesperrt"],
+      "lineup": ["voraussichtliche Aufstellung"],
+      "press_conference": ["Pressekonferenz", "PK"],
+      "rotation": ["Rotation", "Wechsel"],
+      "schedule_congestion": ["Termindichte", "Englische Wochen"],
+      "motivation": ["Motivation", "Saisonziel"],
+      "second_leg": ["Rückspiel"],
+      "aggregate_score": ["Gesamtergebnis", "Hinspiel + Rückspiel"]
+    },
+    "fr": {
+      "injury": ["blessure", "blessé"],
+      "absence": ["absence", "forfait"],
+      "suspension": ["suspension"],
+      "lineup": ["composition probable", "onze probable"],
+      "press_conference": ["conférence de presse"],
+      "rotation": ["rotation", "turnover"],
+      "schedule_congestion": ["calendrier chargé", "enchaînement des matchs"],
+      "motivation": ["motivation", "objectif de saison"],
+      "second_leg": ["match retour"],
+      "aggregate_score": ["score cumulé"]
+    },
+    "tr": {
+      "injury": ["sakatlık", "sakat"],
+      "absence": ["kadro dışı", "yok"],
+      "suspension": ["ceza", "cezalı"],
+      "lineup": ["muhtemel 11", "kadro tahmini"],
+      "press_conference": ["basın toplantısı"],
+      "rotation": ["rotasyon", "dinlendirme"],
+      "schedule_congestion": ["yoğun fikstür"],
+      "motivation": ["motivasyon", "sezon hedefi"],
+      "second_leg": ["rövanş", "ikinci maç"],
+      "aggregate_score": ["iki maç toplamı"]
+    },
+    "ar": {
+      "injury": ["إصابة", "مصاب"],
+      "absence": ["غياب"],
+      "suspension": ["إيقاف"],
+      "lineup": ["التشكيلة المتوقعة", "تشكيلة"],
+      "press_conference": ["مؤتمر صحفي"],
+      "rotation": ["تدوير اللاعبين", "مناوبات"],
+      "schedule_congestion": ["ضغط المباريات", "جدول مزدحم"],
+      "motivation": ["دوافع", "هدف الموسم"],
+      "second_leg": ["مباراة الإياب"],
+      "aggregate_score": ["مجموع المباراتين"]
+    }
+  }
+}

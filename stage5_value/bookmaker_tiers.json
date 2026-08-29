@@ -1,0 +1,29 @@
+{
+  "note": "Bookmaker 质量分级（tier 越小越可信）。匹配：company_id 精确 → company_name 归一化精确。未列出的平台 = unknown（需 support≥2 才进入正式候选）。",
+  "tier1": [
+    "威廉希尔",
+    "Bet365",
+    "Pinnacle",
+    "平博",
+    "澳门",
+    "立博",
+    "Crown"
+  ],
+  "tier2": [
+    "bet365",
+    "易胜博",
+    "韦德",
+    "明陞",
+    "利记",
+    "香港马会",
+    "皇冠"
+  ],
+  "tier3": [
+    "interwetten",
+    "伟德",
+    "12bet",
+    "沙巴",
+    "10BET",
+    "Unibet"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "188": {
+    "canonical_name": "浦和红钻",
+    "country": "日本",
+    "local_language": "ja",
+    "aliases": {
+      "local": ["浦和レッズ"],
+      "english": ["Urawa Red Diamonds"],
+      "chinese": ["浦和红钻"],
+      "short": ["浦和", "Urawa Reds"]
+    }
+  },
+  "741": {
+    "canonical_name": "FC首尔",
+    "country": "韩国",
+    "local_language": "ko",
+    "aliases": {
+      "local": ["FC서울"],
+      "english": ["FC Seoul"],
+      "chinese": ["FC首尔", "首尔FC"],
+      "short": ["首尔"]
+    }
+  },
+  "484": {
+    "canonical_name": "全北现代",
+    "country": "韩国",
+    "local_language": "ko",
+    "aliases": {
+      "local": ["전북 현대 모터스"],
+      "english": ["Jeonbuk Hyundai Motors"],
+      "chinese": ["全北现代"],
+      "short": ["全北"]
+    }
+  },
+  "480": {
+    "canonical_name": "蔚山HD",
+    "country": "韩国",
+    "local_language": "ko",
+    "aliases": {
+      "local": ["울산 HD FC"],
+      "english": ["Ulsan HD FC"],
+      "chinese": ["蔚山HD", "蔚山现代"],
+      "short": ["蔚山"]
+    }
+  },
+  "203": {
+    "canonical_name": "神户胜利船",
+    "country": "日本",
+    "local_language": "ja",
+    "aliases": {
+      "local": ["ヴィッセル神戸"],
+      "english": ["Vissel Kobe"],
+      "chinese": ["神户胜利船"],
+      "short": ["神户", "Vissel"]
+    }
+  }
+}

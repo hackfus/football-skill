@@ -1,0 +1,22 @@
+{
+  "football_db_path": "data/football.db",
+  "training_db_path": "data/training.db",
+  "output_root": "output",
+  "min_ev": 0.05,
+  "edge_skip_pp": 10.0,
+  "no_history_edge_pp": 10.0,
+  "min_history_games": 10,
+  "cup_edge_pp": 5.0,
+  "stale_quote_minutes": 60,
+  "kickoff_wait_minutes": 60,
+  "quote_tolerance": 0.02,
+  "quote_line_tolerance": 0.25,
+  "research_max_age_hours": 24,
+  "cup_keywords": [
+    "杯",
+    "冠",
+    "欧"
+  ],
+  "site_timezone": "Asia/Shanghai",
+  "ev_extreme_threshold": 0.5
+}

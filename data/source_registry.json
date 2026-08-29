@@ -1,0 +1,104 @@
+{
+  "_comment": "Source Registry（2026-08-16）。域名匹配：registered-domain 精确/子域（非子串——防 fake-official-example.com 误命中 example.com）。tier: 1=官方(club/league/FA/组织), 2=国家级主流媒体, 3=专业跟队/地方专业媒体, 4=聚合/球迷站/论坛/社媒（仅线索，不单独支持事实）。country/competition 可扩展，硬编码不在主逻辑。",
+  "global_sources": {
+    "official": [
+      "uefa.com", "fifa.com", "premierleague.com", "laliga.com",
+      "bundesliga.com", "seriea.com", "ligue1.com", "eredivisie.nl",
+      "acmilan.com", "realmadrid.com", "manutd.com", "fcbayern.com",
+      "chelseafc.com", "arsenal.com", "fcbarcelona.com", "juvfc.com"
+    ],
+    "media_tier2": [
+      "bbc.com", "skysports.com", "espn.com", "theguardian.com",
+      "theathletic.com", "marca.com", "as.com", "kicker.de", "bild.de",
+      "gazzetta.it", "lequipe.fr", "goal.com", "90min.com",
+      "transfermarkt.de", "whoscored.com", "fbref.com",
+      "sohu.com", "sina.com.cn"
+    ],
+    "media_tier3": [
+      "getfootballnews.com", "mundodeportivo.com", "corrieredellosport.com",
+      "footballitalia.net", "sempreinter.com"
+    ]
+  },
+  "country_sources": {
+    "JP": {
+      "official": ["jleague.co.jp", "jfa.jp"],
+      "media_tier2": ["sponichi.co.jp", "nikkan.co.jp", "sanspo.com", "kyodo.co.jp", "yahoo.co.jp"],
+      "media_tier3": ["tahichi.jp", "soccerdigestweb.com", "footballchannel.jp"]
+    },
+    "KR": {
+      "official": ["kleague.com", "kfa.or.kr"],
+      "media_tier2": ["yna.co.kr", "hani.co.kr", "koreaherald.com", "chosun.com"],
+      "media_tier3": ["interfootball.co.kr", "footballist.co.kr"]
+    },
+    "BR": {
+      "official": ["cbf.com.br"],
+      "media_tier2": ["globo.com", "uol.com.br", "terra.com.br"],
+      "media_tier3": ["ge.globo.com", "lance.com.br"]
+    },
+    "AR": {
+      "official": ["afa.com.ar"],
+      "media_tier2": ["clarin.com", "lanacion.com.ar", "ole.com.ar", "tycsports.com"],
+      "media_tier3": ["elgrafico.com.ar"]
+    },
+    "TR": {
+      "official": ["tff.org"],
+      "media_tier2": ["fotomac.com.tr", "hurriyet.com.tr", "milliyet.com.tr", "fansati.com.tr"],
+      "media_tier3": ["ajansspor.com"]
+    },
+    "SA": {
+      "official": ["saff.com.sa"],
+      "media_tier2": ["alarabiya.net", "aawsat.com", "okaz.com.sa"],
+      "media_tier3": ["yallakora.com"]
+    },
+    "GB": {
+      "official": ["thefa.com", "efl.com"],
+      "media_tier2": ["mirror.co.uk", "dailymail.co.uk", "telegraph.co.uk", "thetimes.co.uk"],
+      "media_tier3": ["thesun.co.uk", "express.co.uk"]
+    },
+    "ES": {
+      "official": ["rfef.es", "laliga.com"],
+      "media_tier2": ["elpais.com", "elperiodico.com", "sport.es", "mundodeportivo.com"],
+      "media_tier3": ["relevo.com"]
+    },
+    "IT": {
+      "official": ["figc.it", "legaseriea.it"],
+      "media_tier2": ["repubblica.it", "corriere.it", "gazzetta.it", "tuttosport.com"],
+      "media_tier3": ["sempreinter.com"]
+    },
+    "DE": {
+      "official": ["dfb.de", "bundesliga.com"],
+      "media_tier2": ["sueddeutsche.de", "welt.de", "faz.net", "kicker.de"],
+      "media_tier3": ["spox.com"]
+    },
+    "FR": {
+      "official": ["fff.fr", "ligue1.fr"],
+      "media_tier2": ["lemonde.fr", "lequipe.fr", "rmcsport.bfmtv.com"],
+      "media_tier3": ["getfootballnewsfrance.com"]
+    },
+    "PT": {
+      "official": ["fpf.pt", "ligaportugal.pt"],
+      "media_tier2": ["publico.pt", "record.pt", "ojogo.pt", "abola.pt"],
+      "media_tier3": ["maisfutebol.iol.pt"]
+    },
+    "NL": {
+      "official": ["knvb.nl", "eredivisie.nl"],
+      "media_tier2": ["ad.nl", "telegraaf.nl", "nos.nl", "vi.nl"],
+      "media_tier3": ["fcupdate.nl"]
+    }
+  },
+  "competition_sources": {
+    "jpn_j1_league": {"official": ["jleague.co.jp"], "media_tier2": ["soccer-king.jp"]},
+    "kor_k_league_1": {"official": ["kleague.com"], "media_tier2": ["besteleven.com"]},
+    "bra_serie_a": {"official": ["cbf.com.br"], "media_tier2": ["globo.com"]},
+    "arg_primera": {"official": ["afa.com.ar"], "media_tier2": ["ole.com.ar"]},
+    "tur_super_lig": {"official": ["tff.org"], "media_tier2": ["fotomac.com.tr"]},
+    "ksa_pro_league": {"official": ["saff.com.sa"], "media_tier2": ["aawsat.com"]},
+    "uefa_champions_league": {"official": ["uefa.com"], "media_tier2": ["uefa.com"]}
+  },
+  "social": ["twitter.com", "x.com", "facebook.com", "instagram.com", "weibo.com", "threads.net"],
+  "public_suffixes": [
+    "co.jp", "or.jp", "ne.jp", "com.br", "com.tr", "com.sa", "co.kr",
+    "co.uk", "com.ar", "com.mx", "com.au", "co.nz", "com.cn", "com.hk",
+    "com.tw", "co.il", "com.eg", "co.za", "com.co", "com.pe", "com.uy"
+  ]
+}

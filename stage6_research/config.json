@@ -1,0 +1,276 @@
+{
+  "output_root": "output",
+  "max_queries_per_match": 8,
+  "risk_types": [
+    "injury",
+    "lineup",
+    "motivation",
+    "weather",
+    "coach",
+    "other"
+  ],
+  "source_types": [
+    "official",
+    "media",
+    "social",
+    "unknown"
+  ],
+  "research_league_priority": [
+    {
+      "name": "欧冠",
+      "aliases": [
+        "欧冠",
+        "欧洲冠军联赛",
+        "UEFA Champions League"
+      ]
+    },
+    {
+      "name": "欧罗巴",
+      "aliases": [
+        "欧罗巴",
+        "欧联杯",
+        "Europa League"
+      ]
+    },
+    {
+      "name": "欧协",
+      "aliases": [
+        "欧协",
+        "欧协联",
+        "Conference League"
+      ]
+    },
+    {
+      "name": "亚冠",
+      "aliases": [
+        "亚冠",
+        "AFC Champions League"
+      ]
+    },
+    {
+      "name": "解放者杯",
+      "aliases": [
+        "解放者杯",
+        "Libertadores"
+      ]
+    },
+    {
+      "name": "南美杯",
+      "aliases": [
+        "南美杯",
+        "Sudamericana"
+      ]
+    },
+    {
+      "competition_id": "36",
+      "name": "英超",
+      "aliases": [
+        "英超",
+        "Premier League"
+      ]
+    },
+    {
+      "competition_id": "31",
+      "name": "西甲",
+      "aliases": [
+        "西甲",
+        "La Liga"
+      ]
+    },
+    {
+      "name": "意甲",
+      "aliases": [
+        "意甲",
+        "Serie A"
+      ]
+    },
+    {
+      "name": "德甲",
+      "aliases": [
+        "德甲",
+        "Bundesliga"
+      ]
+    },
+    {
+      "name": "法甲",
+      "aliases": [
+        "法甲",
+        "Ligue 1"
+      ]
+    },
+    {
+      "name": "荷甲",
+      "aliases": [
+        "荷甲",
+        "Eredivisie"
+      ]
+    },
+    {
+      "name": "比甲",
+      "aliases": [
+        "比甲",
+        "Pro League"
+      ]
+    },
+    {
+      "name": "葡超",
+      "aliases": [
+        "葡超",
+        "Primeira Liga"
+      ]
+    },
+    {
+      "name": "土超",
+      "aliases": [
+        "土超",
+        "Süper Lig"
+      ]
+    },
+    {
+      "name": "苏超",
+      "aliases": [
+        "苏超",
+        "Scottish Premiership"
+      ]
+    },
+    {
+      "competition_id": "25",
+      "name": "日职联",
+      "aliases": [
+        "日职",
+        "日职联",
+        "J1 League",
+        "Jリーグ"
+      ]
+    },
+    {
+      "competition_id": "15",
+      "name": "韩K联",
+      "aliases": [
+        "韩K",
+        "韩K联",
+        "K联赛",
+        "K League 1",
+        "K리그"
+      ]
+    },
+    {
+      "competition_id": "60",
+      "name": "中超",
+      "aliases": [
+        "中超",
+        "Chinese Super League"
+      ]
+    },
+    {
+      "name": "澳超",
+      "aliases": [
+        "澳超",
+        "A-League"
+      ]
+    },
+    {
+      "competition_id": "4",
+      "name": "巴西甲",
+      "aliases": [
+        "巴西甲",
+        "Brasileirão",
+        "Serie A Brasil"
+      ]
+    },
+    {
+      "name": "阿甲",
+      "aliases": [
+        "阿甲",
+        "Primera División Argentina"
+      ]
+    },
+    {
+      "competition_id": "21",
+      "name": "美职业",
+      "aliases": [
+        "美职业",
+        "美职联",
+        "MLS"
+      ]
+    },
+    {
+      "name": "沙特联",
+      "aliases": [
+        "沙特联",
+        "Saudi Pro League"
+      ]
+    },
+    {
+      "competition_id": "37",
+      "name": "英冠",
+      "aliases": [
+        "英冠",
+        "Championship"
+      ]
+    },
+    {
+      "name": "意杯",
+      "aliases": [
+        "意杯",
+        "意大利杯",
+        "Coppa Italia"
+      ]
+    },
+    {
+      "name": "国王杯",
+      "aliases": [
+        "国王杯",
+        "Copa del Rey"
+      ]
+    },
+    {
+      "name": "足总杯",
+      "aliases": [
+        "足总杯",
+        "FA Cup"
+      ]
+    },
+    {
+      "name": "德国杯",
+      "aliases": [
+        "德国杯",
+        "DFB Pokal"
+      ]
+    },
+    {
+      "name": "法国杯",
+      "aliases": [
+        "法国杯",
+        "Coupe de France"
+      ]
+    },
+    {
+      "name": "联赛杯",
+      "aliases": [
+        "联赛杯",
+        "EFL Cup",
+        "League Cup"
+      ]
+    },
+    {
+      "name": "苏联杯",
+      "aliases": [
+        "苏联杯",
+        "Scottish League Cup"
+      ]
+    },
+    {
+      "name": "决赛",
+      "aliases": [
+        "决赛",
+        "Final"
+      ]
+    }
+  ],
+  "research_league_exclude": [
+    "友谊"
+  ],
+  "research_scope": "priority_only",
+  "research_skip_normal_leagues": true
+}

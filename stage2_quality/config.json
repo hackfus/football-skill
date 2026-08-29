@@ -1,0 +1,27 @@
+{
+  "odds_expiry_minutes": 60,
+  "odds_stale_warn_minutes": 30,
+  "min_bookmakers_1x2": 5,
+  "min_bookmakers_asian": 3,
+  "min_bookmakers_overdown": 3,
+  "min_1x2_snapshots": 20,
+  "min_asian_snapshots": 10,
+  "min_overdown_snapshots": 10,
+  "min_history_seasons": 3,
+  "min_history_matches": 300,
+  "min_score_coverage": 0.8,
+  "history_db_root": "历史数据库",
+  "output_root": "output",
+  "severity": {
+    "kickoff_status": "critical",
+    "basic_info": "normal",
+    "odds_1x2_exists": "critical",
+    "bookmaker_1x2_count": "critical",
+    "bookmaker_asian_count": "normal",
+    "odds_freshness": "critical",
+    "odds_sufficiency": "normal",
+    "asian_overdown_current": "normal",
+    "history_matches": "info",
+    "history_coverage": "info"
+  }
+}

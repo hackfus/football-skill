@@ -1,0 +1,31 @@
+{
+  "run_id": "",
+  "created_at": "2026-08-17T18:24:40+08:00",
+  "quality": "D:\\python code\\football-skill-zcode\\output\\20260817_182425\\quality.jsonl",
+  "analysis": "D:\\python code\\football-skill-zcode\\output\\20260817_182429_analysis\\analysis.jsonl",
+  "value": "D:\\python code\\football-skill-zcode\\output\\20260817_182431_value\\value.jsonl",
+  "research_tasks": "D:\\python code\\football-skill-zcode\\output\\20260817_182432_research\\research_tasks.jsonl",
+  "research": null,
+  "decision": "D:\\python code\\football-skill-zcode\\output\\release_gate_decision\\decision.jsonl",
+  "render": null,
+  "input_snapshot": {
+    "football_db": "3271131631fd45c7",
+    "training_db": "cfb2036d5a58334b"
+  },
+  "model": {
+    "model_id": 35,
+    "elo_sha256": "24d6f62feab708b9",
+    "poisson_sha256": "b506eafb8f58e01e",
+    "trained_until": "2026-08-06 08:00",
+    "validation_passed": true
+  },
+  "timestamps": {
+    "quality": null,
+    "analysis": null,
+    "value": null,
+    "research_tasks": null,
+    "research": null,
+    "decision": "2026-08-17T18:24:40+08:00",
+    "render": null
+  }
+}

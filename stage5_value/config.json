@@ -1,0 +1,7 @@
+{
+  "football_db_path": "data/football.db",
+  "output_root": "output",
+  "min_ev": 0.05,
+  "max_quotes_per_match": 0,
+  "top_k_quotes_per_contract": 3
+}

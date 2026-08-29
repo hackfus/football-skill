@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 数据（大文件/易变，禁止误提交）
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.db.lock
+
+# 一次性产物
+output/
+*.zip
+.zcode/
+
+# 模型文件（可重建，不入库）
+stage3_model/models/

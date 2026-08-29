@@ -1,0 +1,5 @@
+filelock>=3.13,<4
+# Windows 下 zoneinfo 需要 IANA 时区数据库(Asia/Shanghai 等)
+tzdata>=2024.1
+# 阶段 2 起各阶段的单元测试框架
+pytest>=8,<9
